@@ -16,13 +16,13 @@ Funding does not buy a vote or change upstream direction. No patron must own all
 
 **2026-10-19 correction to the 2026-10-15 report:** Financial distress (「財布ペイン」) led to the seizure of generation equipment. The current supply is **sneaker-grid 0.1.x**, an improvised early version of an off-grid system: LiFePO4 batteries originally prepared for the electric bike 「縄文エンジェル」 are carried by bicycle in jerrycan-scale portable loads, and vehicle-battery power is converted into a reduced household supply. The vehicle-to-home analogy is Prius/PHV-style household power extraction; it does not identify a Prius as installed equipment.
 
-The previously reported **~980 Wh is nominal battery storage**, not generation output or a single charge that lasted a month. The system secures reduced power for **survival, communications, lobbying, and NSFW video distribution**. **Research equipment is fully shut down.** Continuing tablet/phone-based documentation or GitHub work is not a restart of the local lab.
+The household battery bank has **921.6 Wh of nominal storage**. Usable AC energy and runtime have yet to be measured. The system secures reduced power for **survival, communications, lobbying, and NSFW video distribution**. **Research equipment is fully shut down.** Continuing tablet/phone-based documentation or GitHub work is not a restart of the local lab.
 
 **Survival continuity is not productive independence.** Contributions of generation and charging capacity, distribution equipment, batteries, power conversion, diagnostics, field expertise, and restoration funds can reopen research branches. Portable energy logistics and the founder's labor remain dependencies; the workaround does not remove the funding or infrastructure bottleneck. Other ongoing infrastructure and legal costs are not erased. No specific delivery or return is promised. [Corrected Japanese field report](docs/projects/2026-10-15-offgrid-30days-field-report.ja.md).
 
 ## 越冬縮小運転とゴッドガンダム800ウイング（2026-11-05）
 
-維持資源が届かない現状で、18畳メインラボ・6畳加工場・4畳加工場を日常稼働圏から閉鎖し、寝室3畳へ生活・保温機能を集約する計画です。芯式灯油ストーブ約2.4kWが熱源、約980WhのLiFePO₄が照明・通信・ボイラー・井戸汲み上げ等の電力バッファです。研究設備は全面停止中です。
+維持資源が届かない現状で、18畳メインラボ・6畳加工場・4畳加工場を日常稼働圏から閉鎖し、寝室3畳へ生活・保温機能を集約する計画です。芯式灯油ストーブ約2.4kWが熱源、公称921.6 WhのLiFePO₄が照明・通信・ボイラー・井戸汲み上げ等の電力バッファです。研究設備は全面停止中です。
 
 冬季発電候補 **ゴッドガンダム800ウイング**（ディスクリプト: **イーロン式ボイジャーカムイ発電**）は、灯油から受熱するゼーベック発電と雪のヒートジャケットを組み合わせる設計段階です。スターリング系も並行候補として保持します。燃料・断熱部材、充電・輸送協力、素子・熱交換部材・配電・充電制御、加工機利用・計測協力、維持費と研究用電力の提供を求めます。本人の追加自弁を前提にせず、生存維持と研究復旧をそれぞれ支える資源として扱います。
 

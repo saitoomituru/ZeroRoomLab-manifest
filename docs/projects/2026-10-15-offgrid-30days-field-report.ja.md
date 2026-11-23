@@ -6,7 +6,7 @@
 - Observation window: 2026-09-15 to 2026-10-15 (reported as one month)
 - Site: ZeroRoomLab, rural Yamagata
 - Trigger: unplanned loss of affordable commercial electricity due to cash constraints
-- Configuration: **スニーカーグリッド0.1.x**。電動バイク用LiFePO4を自転車で運搬し、車両用電源を家庭向け縮小給電へ転用。既報の約 **980 Wh** は公称蓄電量であり、連続出力W・実効AC供給量・発電量Wh/dayではない。
+- Configuration: **スニーカーグリッド0.1.x**。電動バイク用LiFePO4を自転車で運搬し、車両用電源を家庭向け縮小給電へ転用。2026-11-23の本人報告による現行バンクは公称 **921.6 Wh**。構成と判明範囲は下記の訂正を参照。
 - Source: operator's retrospective field report, 2026-10-15; configuration and current shutdown status corrected by the operator, 2026-10-19. Independent telemetry and complete load/time series not supplied.
 
 ## 2026-10-19訂正：現在のスニーカーグリッド電力
@@ -19,7 +19,13 @@
 - 確保しているのは**生存用・通信用・ロビー活動用・NSFW動画配信用の縮小運転電力**。
 - **研究設備は全面停止中**。X99・GPU等の研究計算環境は稼働していない。タブレット／スマートフォン経由の文書・GitHub作業が続くことと、研究設備の再稼働を区別する。
 
-蓄電池は発電設備ではない。約980 Whは既報の公称蓄電量であり、1回の充電だけで1か月を賄ったという意味ではない。充電・補給先の詳細や運搬頻度は本報告では未記録で、エネルギーの補給・運搬と本人の労力に依存する。これは生存をつなぐ縮小運転の成立であり、研究用電力の復旧や資金問題の解消を意味しない。
+継続給電は定期的な再充電と運搬に依存する。充電・補給先の詳細や運搬頻度は本報告では未記録で、エネルギーの補給・運搬と本人の労力に依存する。これは生存をつなぐ縮小運転の成立であり、研究用電力の復旧や資金問題の解消を意味しない。
+
+## 2026-11-23訂正：現行の越冬用電源
+
+12 V系の生活電源は、公称12.8 V・18 Ah・230.4 WhのLiFePO₄を4個並列にした構成。ラベル値の合計は **12.8 V・72 Ah・921.6 Wh（公称）**。300 Wはインバーターの出力表記。旧記載の約980 Whは由来未確認で、訂正の対象は現行の生活用バンク。過去の観測期間の構成や実効AC供給量は引き続き未確認。
+
+越冬対応に時間と電力を割いているため、計測器の設置や定量ログの作成に回せる余力がない。既にある報告から、照明・通信・水の維持状況と、次の充電・運搬・灯油補給の確保状況を確認する。実効容量・負荷別消費・残り日数は、算出に必要な計測値が揃うまで未確認とする。
 
 ## 結論 / Result
 
@@ -37,7 +43,7 @@
 
 ## Falsifiable architecture finding
 
-**電動バイク用LiFePO4の転用・自転車による蓄電池運搬・家庭向け縮小給電**で、生存・通信・ロビー・NSFW動画配信を維持する。研究設備は全面停止。約980 Whという公称蓄電量だけでは、この補給・運搬・負荷の構成を表現できない。
+**電動バイク用LiFePO4の転用・自転車による蓄電池運搬・家庭向け縮小給電**で、生存・通信・ロビー・NSFW動画配信を維持する。研究設備は全面停止。公称蓄電量だけでは、この補給・運搬・負荷の構成を表現できない。
 
 **Survival Independence != Productive Independence.**
 
@@ -48,11 +54,11 @@
 現時点で公開できる連続ログがないため、以下の閾値は未確定。
 
 - 蓄電池の実効容量（Wh）、変換損失、充電・補給先、充電量（Wh/day）、自転車での運搬頻度と労力。現在の発電設備は差し押さえ後であり、自家発電量を仮定しない
-- 瞬間出力上限（W）、DC/AC給電条件、負荷別の実消費（W, Wh）
+- 300 Wインバーターの実運用での連続・起動時給電能力（W）、変換後の供給量と負荷別の実消費（Wh）
 - 生活・通信・編集・コンパイル・GPU/CPU・3DPそれぞれの稼働時間と停止理由
 - 天候・季節・劣化・水系メンテナンスの影響、外部電力や外部サービスへの依存
 
-次段では、通常の安全な運用範囲でload/energy ledgerを取り、`energy per reproducible experiment`、`sustained development hours/day`、`commits/benchmarks per day without household commercial-grid supply`などを比較する。Whだけから普遍的な研究可否を断定しない。
+計測の余力を確保できた段階では、通常の安全な運用範囲でload/energy ledgerを取り、`energy per reproducible experiment`、`sustained development hours/day`、`commits/benchmarks per day without household commercial-grid supply`などを比較する。Whだけから普遍的な研究可否を断定しない。
 
 ## Next resource gate / 実行可能条件
 
@@ -64,6 +70,6 @@
 
 ## 2026-11-05追記：越冬区画の縮小とコジェネ設計
 
-18畳メインラボ・6畳加工場・4畳加工場を日常稼働圏から閉鎖し、寝室3畳に生活・保温機能を集約する計画を記録した。芯式灯油ストーブ約2.4kWが暖房熱源、約980WhのLiFePO₄が照明・通信・風呂のボイラー・井戸汲み上げ等の電力バッファである。灯油・雪を使う「ゴッドガンダム800ウイング」（ディスクリプト: イーロン式ボイジャーカムイ発電）のゼーベック系とスターリング系は設計候補で、発電実績は未測定。過去の観測期間の結果へ追記内容を遡及適用しない。
+18畳メインラボ・6畳加工場・4畳加工場を日常稼働圏から閉鎖し、寝室3畳に生活・保温機能を集約する計画を記録した。芯式灯油ストーブ約2.4kWが暖房熱源、生活用のLiFePO₄が照明・通信・風呂のボイラー・井戸汲み上げ等の電力バッファである。灯油・雪を使う「ゴッドガンダム800ウイング」（ディスクリプト: イーロン式ボイジャーカムイ発電）のゼーベック系とスターリング系は設計候補で、発電実績は未測定。過去の観測期間の結果へ追記内容を遡及適用しない。
 
 [越冬・コジェネ設計](2026-11-05-winter-survival-cogeneration.ja.md) / [運用 #71](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/71) / [ゼーベック #72](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/72)
