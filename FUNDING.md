@@ -12,6 +12,34 @@ Funding does not buy a vote or change upstream direction. No patron must own all
 
 > No throne is promised. You may still become part of the provenance.
 
+## 次元主権の研究を支える
+
+ZeroRoomLabは、どう生き、何を探究し、どう表現するかを当事者自身が決められる条件を研究しています。私たちはこれを「次元主権」と呼びます。
+
+- [SphereOS Atlantis](https://github.com/saitoomituru/SphereOS-Atlantis) — 自分たちのWorldをつくり、その境界と接続を決める公開アーキテクチャ。
+- [PSYCHO-Py800MCP](https://github.com/saitoomituru/PSYCHO-Py800MCP) — 自分たちで計測し、判断の根拠を確かめるためのMCPブリッジ。
+- [Anywhere-Vacuum-Bed](https://github.com/saitoomituru/Anywhere-Vacuum-Bed) — 特撮や成人向け作品を含む制作現場の安全性と改良可能性を探究するオープンハードウェアの試作。
+
+特撮や成人向け作品を含む制作現場で、身体と生命を賛美する表現を支える基礎技術を研究します。市販のジョークグッズで設計や試験条件が開示されないと、品質を確かめたり、制作現場に合わせて改良したりすることが難しくなります。医療や防衛で培われた計測・検証の知見も参照しながら、表現者が検証に参加できるオープンハードウェアを育てます。
+
+技術者とアーティストは公開設計と試験記録を読み、安全性がどの条件まで確認できたか、何が未確認かを共同で探究します。開発者の齋藤みつるも、アーティストであり使用当事者として、自分の意思で検証に参加する方針です。参加や中止は当事者本人が決めます。観察・失敗・疑問は[Issue](https://github.com/saitoomituru/Anywhere-Vacuum-Bed/issues)へ、設計や文書の改善は[Pull Request](https://github.com/saitoomituru/Anywhere-Vacuum-Bed/pulls)へ共有できます。
+
+研究の目的は基礎技術と芸術制作です。商用製品化や軍事・医療用途への展開では、それぞれの提供主体が該当する専門資格、規格、認可要件に沿って安全性と適合性を独自に検証し、必要な手続きを行います。
+
+支援は、電力・計算資源・計測機材、試作、検証記録と設計資料の公開、翻訳、研究継続の基盤に充てます。[GitHub Sponsors](https://github.com/sponsors/saitoomituru)
+
+### Support research into dimensional sovereignty
+
+ZeroRoomLab studies what it takes for people to decide how they live, what they investigate, and how they express themselves. We call this dimensional sovereignty.
+
+- [SphereOS Atlantis](https://github.com/saitoomituru/SphereOS-Atlantis) — An open architecture for creating worlds and deciding how they connect.
+- [PSYCHO-Py800MCP](https://github.com/saitoomituru/PSYCHO-Py800MCP) — A measurement bridge designed to help people inspect the evidence behind their own decisions.
+- [Anywhere-Vacuum-Bed](https://github.com/saitoomituru/Anywhere-Vacuum-Bed) — An open hardware prototype for studying safety and adaptability in special-effects and adult-oriented productions.
+
+Our open hardware research draws on measurement and validation practices to support artistic work that celebrates bodies and life. Open designs and test records give engineers and artists a basis for investigating the limits together. I plan to take part as an artist and a user. Participants decide whether to take part or stop. We use GitHub Issues to share findings and pull requests to review improvements. Organizations adapting the work for commercial, military, or medical deployment are responsible for their own validation and applicable qualifications and approvals.
+
+Sponsorship helps fund research power, computing, measurement equipment, prototyping, public documentation, and translation.
+
 ## Field evidence: sneaker-grid survival power; research equipment shut down
 
 **2026-10-19 correction to the 2026-10-15 report:** Financial distress (「財布ペイン」) led to the seizure of generation equipment. The current supply is **sneaker-grid 0.1.x**, an improvised early version of an off-grid system: LiFePO4 batteries originally prepared for the electric bike 「縄文エンジェル」 are carried by bicycle in jerrycan-scale portable loads, and vehicle-battery power is converted into a reduced household supply. The vehicle-to-home analogy is Prius/PHV-style household power extraction; it does not identify a Prius as installed equipment.

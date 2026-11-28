@@ -1,5 +1,7 @@
 # ZeroRoomLab-manifest
 
+ZeroRoomLabは、どう生き、何を探究し、どう表現するかを当事者自身が決められる条件を研究しています。私たちはこれを「次元主権」と呼びます。 [SphereOS・計測MCP・表現現場のオープンハードウェアを支える](FUNDING.md#次元主権の研究を支える)
+
 **旧OrganizationとSphere系の研究史:** [設計値・規格上限・実測の読解、近年のAI安全課題との長期的な対応](docs/operations/historical-organization-architecture-claims-and-ai-safety-lineage.ja.md)。HIPSTAR時代の商業ディストリビューションは、将来スケールの実装資源を求めるベンチャー向けビジョンを含む。設計達成を実機実測と混同しない。
 
 ## CATS / 毛玉グラフ（仮）（2026-10-21）

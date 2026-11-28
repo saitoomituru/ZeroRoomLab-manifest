@@ -14,6 +14,8 @@ CC BY 4.0. Use freely, but preserve attribution when carrying the flavor forward
 
 **ZeroRoomLab は、独立R&D、情報子工学・SphereOS、OSS／OSH、文化・神話、地域インフラを横断する研究所です。** このManifestは、実装の正本、未解決の仮説、実験記録、責務と権限境界を横断して辿るための公開入口です。単一の製品や政策提案を研究所全体の代表にしません。
 
+ZeroRoomLabは、どう生き、何を探究し、どう表現するかを当事者自身が決められる条件を研究しています。私たちはこれを「次元主権」と呼びます。 [SphereOS・計測MCP・表現現場のオープンハードウェアを支える](FUNDING.md#次元主権の研究を支える)
+
 **入口 / Quick paths:** [研究と設計の概要](docs/theory/semantic-fold-os-architecture.ja.md) · [Repository map](#repository-map) · [研究所の運用モデル](#manifest-operating-model) · [AIエージェント向け手順](#using-this-repository-as-an-ai-context-formatter) · [研究の継続・資金と現物支援](docs/funding/README.ja.md) · [政策提案・公開記録](#project-wide-publications-and-policy-proposals)
 
 ZeroRoomLab is a one-person research studio and fabrication space
