@@ -12,6 +12,40 @@ Funding does not buy a vote or change upstream direction. No patron must own all
 
 > No throne is promised. You may still become part of the provenance.
 
+## Fund the Baseload. Enable the Research.
+
+ZeroRoomLab's first funding priority is **recurring institutional core funding (operating baseload)** for the normal operation of an independent R&D lab and its cultural and performance activities. We seek operating resources on the scale of a mid-sized company, not payment for completed deliverables or a national-scale deployment budget. Emergency survival-mode operation is not our normal operating budget.
+
+- **Research lab baseload:** researcher livelihoods and compensation, collaborators, reliable electricity, communications, heating, facilities, maintenance of existing equipment, consumables, routine compute, documentation, publication, and translation.
+- **Erotic performance and cultural baseload:** lawful NSFW kagura and other cultural and performance work, costumes, filming, lighting, audio, music and video production, streaming infrastructure, performer and production compensation, and safety management. This is a core operation in its own right, not contingent on a shift to SFW content or fundraising performance.
+- **Standing legal and organizational baseload:** legal-department-equivalent staffing, ongoing retainers and specialist casework, IP, contracts, accounting, governance, confidentiality, evidence preservation, and emergency response. The existing legal resource gate remains in force.
+
+**Separate capital expenditure:** capability-expansion equipment such as NPUs (including Tenstorrent Blackhole), new PCs and suitable hosts, and major GPU/HPC equipment is funded separately from normal operation of existing assets. Dedicated large experiments and purpose-bounded institutional advocacy remain separate resource branches.
+
+Existing designs, code, and staged validation plans are available; the principal current constraints are research electricity, compute, operating resources, and legal capacity. Component-specific implementation and test boundaries remain as documented. Research funding sustains the ability to test hypotheses, not a prerequisite of proven success or commercial-scale assurance. Negative results, counterexamples, and limits are recorded too.
+
+The mid-sized-company comparison describes the intended resource scale, not a cost estimate. Monthly and annual budgets and staffing are to be established from actual expenses and specialist quotes. Existing project-specific funding targets are not the total operating baseload.
+
+Under the Non-Exclusive Seed Steward policy, multiple supporters may share bounded commitments by purpose, duration, and exposure. Funding buys no guaranteed outcome, repayment, exclusivity, upstream vote, or access to private records. Resource use, execution, stops, and failures are documented where disclosure is appropriate.
+
+[GitHub Sponsors](https://github.com/sponsors/saitoomituru) · [日本語資金調達正本](docs/funding/README.ja.md#最優先募集恒常的な基盤運営資金ベースロード)
+
+### 研究所のベースロードを支えてください
+
+ZeroRoomLabの最優先の資源募集は、独立R&Dと文化・芸能活動を正常に継続するための**恒常的な基盤運営資金（ベースロード／Institutional Core Funding）**です。個別成果物の購入や国家級の大規模デプロイ予算ではなく、中堅企業程度の運営資源を想定した研究主体の維持を求めています。現行の生存限界での縮小運転を標準予算にしません。
+
+- **研究所ベースロード:** 研究者の生活・人件費、協力者報酬、安定電力、通信、暖房、施設維持、既存設備の保守、消耗品、日常的な計算資源、記録・公開・翻訳。
+- **お色気芸能ベースロード:** 合法なNSFW神楽を含む文化・芸能活動、衣装、撮影・照明・音響、音楽・映像制作、配信環境、制作・出演者の人件費と安全管理。研究所と同じく中核活動として維持し、SFWへの変更や資金調達実績を条件にしない。
+- **法務・組織ベースロード:** 常設法務部相当の人員、継続顧問、案件別専門家費用、知財・契約・会計・ガバナンス、守秘・証拠保全と緊急対応。法務資源ゲートは維持する。
+
+**追加設備投資は別枠:** NPU（Tenstorrent Blackhole等）、新規PC・対応ホスト、高額GPU/HPC設備などの研究能力拡張は、既存設備の正常稼働に必要な運営費と分けて募集します。特定の大型実験、用途限定の制度提案・ロビー活動も既存の資源branchとして保持します。
+
+既存の設計、コード、段階別の検証計画があり、現時点の主要な制約は研究用電力、計算資源、運営・法務資源です。未実装・未試験の境界は各リポジトリの記録に従います。研究資金は検証能力を維持するためのものであり、成功済みの成果や商業規模の保証を前提にしません。失敗・反証・適用限界も記録します。
+
+中堅企業程度という表現は募集の規模感であり、確定見積額ではありません。月額・年額・人員構成は実際の費目と専門家見積に基づいて確定します。既存の個別目標額は総ベースロード額ではありません。
+
+Non-Exclusive Seed Steward方針に従い、複数の支援者が用途・期間・負担上限を分担できます。支援は成果保証、返済、独占、上流の議決権、私的資料へのアクセスを購入するものではありません。公開可能な用途・実行・停止・失敗の記録を残します。
+
 ## 次元主権の研究を支える
 
 ZeroRoomLabは、どう生き、何を探究し、どう表現するかを当事者自身が決められる条件を研究しています。私たちはこれを「次元主権」と呼びます。
