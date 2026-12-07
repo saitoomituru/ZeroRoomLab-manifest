@@ -16,6 +16,12 @@ CC BY 4.0. Use freely, but preserve attribution when carrying the flavor forward
 
 ZeroRoomLabは、どう生き、何を探究し、どう表現するかを当事者自身が決められる条件を研究しています。私たちはこれを「次元主権」と呼びます。 [SphereOS・計測MCP・表現現場のオープンハードウェアを支える](FUNDING.md#次元主権の研究を支える)
 
+**Fund the Baseload. Enable the Research. / 研究所のベースロードを支えてください。**
+
+最優先の募集は研究所・お色気芸能（合法なNSFW神楽を含む）・常設法務の恒常的な基盤運営資源です。既存設備の正常稼働を支え、NPUや新規PC等の追加設備投資とは分けます。[資金調達の正本](docs/funding/README.ja.md#最優先募集恒常的な基盤運営資金ベースロード) / [GitHub Sponsors](https://github.com/sponsors/saitoomituru)。
+
+Our first funding priority is recurring institutional core funding for the lab, erotic performance and cultural work, and standing legal capacity. Support normal operation of existing assets separately from additional NPU or PC acquisition. [Funding details](FUNDING.md#fund-the-baseload-enable-the-research) / [GitHub Sponsors](https://github.com/sponsors/saitoomituru).
+
 **入口 / Quick paths:** [研究と設計の概要](docs/theory/semantic-fold-os-architecture.ja.md) · [Repository map](#repository-map) · [研究所の運用モデル](#manifest-operating-model) · [AIエージェント向け手順](#using-this-repository-as-an-ai-context-formatter) · [研究の継続・資金と現物支援](docs/funding/README.ja.md) · [政策提案・公開記録](#project-wide-publications-and-policy-proposals)
 
 ZeroRoomLab is a one-person research studio and fabrication space
