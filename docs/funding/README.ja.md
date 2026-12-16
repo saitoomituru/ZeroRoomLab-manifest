@@ -42,6 +42,8 @@ Non-Exclusive Seed Steward方針に従い、複数の支援者が用途・期間
 
 ## 読む順番
 
+- [創業者への判断集中と比較試験の資源](founder-handoff-trial.ja.md)（#66）
+
 1. [Non-Exclusive Seed Steward 方針](non-exclusive-seed-steward.ja.md)
 2. [Open Lineage / Fork / 正統性ポリシー](open-lineage-and-fork-policy.ja.md)
 3. [技術知識の再利用と評価・研究資源還流ギャップ（検証仮説）](knowledge-reuse-attribution-resource-return-hypothesis.ja.md)
