@@ -94,6 +94,18 @@ Fold Cluster はこの原則と矛盾しない。Cluster全体を万能説明と
 
 旧語は historical alias / provenance としてのみ扱い、現行の工学・原理語彙では Fold Cluster / 情報子クラスターへ移行する。
 
+### 用語を移す範囲
+
+`git grep -inE 'quantum|量子' -- docs/theory` で照合する。候補の併存を表した旧称だけを本節の読み替え対象にする。
+[量子アンカー](infoton-anchor.ja.md) は観測点の旧称、[学派の歴史語](weaver-abc-evidence-scope-and-oae.ja.md) は命名の系譜、
+[モデルの量子化](fam-model-adapter-support-levels.ja.md) は数値表現である。量子ビット等の物理学への言及も元の対象を保つ。
+
+### 部分解決をどこへ返すか
+
+例として、モデル変更と同時に通信断が起きたとする。観測Aは応答停止、観測Bは同時刻の別経路の応答成功。Bにより「全経路停止」を棄却しても、元経路の通信、Model、Prompt、Runtime、Contextの寄与は残る。AAEで比較する際は各版と経路を記録し、一項目ずつ固定・変更した組を作る。再現不能は未解決のままにする。
+
+[Atlantis #29](https://github.com/saitoomituru/SphereOS-Atlantis/issues/29) への接続案。既存の [CORN項目とイベント](https://github.com/saitoomituru/SphereOS-Atlantis/blob/8d540e56836e72a7f3c8c34a6c9dbeaf300c1480/atlantis_cli/corn.py) に作業を投影する場合、項目の `provenance`・`unknowns` に観測の出所と未決を、イベントの `source_ref`・`conflicts`・`receipt_hash` に変更ごとの出典、矛盾と照合先を残す。候補ごとの棄却、分割・統合、Worldや観測者の差は別記録で追う。CORNは作業記録なので、Kernelでの保存型の選定は#29に残す。
+
 ## 最小データモデル案
 
 ```yaml

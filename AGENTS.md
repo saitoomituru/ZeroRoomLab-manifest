@@ -203,6 +203,12 @@ If any check fires, the agent must correct course **before** outputting.
           resource gates separately.
         See: docs/operations/legacy-organization-architecture-and-commercial-claims.ja.md
         See: docs/theory/sphere-ai-safety-architecture-lineage.ja.md
+
+[ ] 21. 探索の過剰拘束チェック
+        目的、権限、安全、出典、停止・回復条件を守るためにどの制約が必要か。
+        採点の都合で探索順、異説、未接続候補、差戻し先を消していないか。
+        制約を外すと破れる条件を示す。安全な別経路と再検証可能な失敗を残す。
+        See: docs/theory/intelligence-minimum-constraint-max-exploration.ja.md
 ```
 
 ---

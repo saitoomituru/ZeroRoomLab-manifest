@@ -68,6 +68,14 @@ FAMNode := {
 }
 ```
 
+### 構造と実行記録の読み分け
+
+[selector正本](fam-module-selector-and-fold-scope.ja.md) に従い、`self` は現FAM module、`this` は現node。
+同じFold内で `parent_id` と `children` は包含、`depends_on` は依存の宣言を表す。
+名前付きobjectをアドレス指定できる。兄弟のarrayは並列の表現で、添字から実行順を作らない。
+例えばA・B・Cを構造順に配置し、今回AからCへ渡した場合、CのL軸の `prev` はB、mL軸の `before` はAとなる。
+Aの `next` はB、`after` はC。runの記録がなければmLは未確定。親への修正提案も別Foldの同名nodeには送らない。
+
 実装上必要な制御項目：
 
 | 項目 | 役割 |

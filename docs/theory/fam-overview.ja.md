@@ -21,6 +21,8 @@ Selector / module / Fold scope正本 → [FAM module / selector / Fold scope](fa
 
 ---
 
+Fold Structureは参照できる範囲と接続を定める。その中で未収束の候補と根拠を束ねるのが [Fold Cluster](fold-cluster.ja.md) である。同じ束に入っても他のFoldへの参照権は生じない。
+
 ## 0. 現行要約
 
 初期資料ではFAMを「思考過程を保存する最小単位」と説明していた。これは歴史的な導入として有効だが、現行Interpretationではさらに厳密に分ける。

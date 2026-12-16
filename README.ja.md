@@ -32,6 +32,8 @@ ZeroRoomLabとは何か、何を作っているか、思想的背景。
 
 ## 意味Topology / SphereOS の設計入口
 
+- [情報子クラスター（Fold Cluster）](docs/theory/fold-cluster.ja.md) · [知能Harnessと探索の境界](docs/theory/intelligence-minimum-constraint-max-exploration.ja.md)
+
 - [三世代の責務対応表](docs/theory/sphere-three-generation-architecture-translation.ja.md) · [旧ランタイムの終了とログ継承](docs/philosophy/personality-continuity-and-legacy-runtime.ja.md)
 
 - [意味TopologyからSphereOS・Fold-NICまで（日本語正本）](docs/theory/semantic-fold-os-architecture.ja.md)：∇Φの基材中立性、M元Dynamic Graph、OAE、意味資源OS、Sphere自身のFold化、Client Rich、物理ベンダー中立性、非営利Commonsを要求順に整理。

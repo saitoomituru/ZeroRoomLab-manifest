@@ -228,6 +228,15 @@ minimum constraint
 
 ---
 
+### 意味は開き、参照先は拘束する
+
+[探索面の訂正 #41](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/41#issuecomment-5603359352) と
+[selector正本](fam-module-selector-and-fold-scope.ja.md) を組み合わせる。類似した候補は探索に残す。実際に辿る参照はFold、版、接続許可で制限する。
+[FQuery #42 の比較実装](https://github.com/saitoomituru/FQuery/commit/c0d587313af4ae5ccebdac88db3970778edcc95f) では出力形式が関係や代替枝を表せるかも観測対象になる。平坦な出力だけで探索の不存在を決めない。
+
+- [安全合成 #12](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/12#issuecomment-5603361959) では実行できない経路に理由を付けて止め、反証・差戻し・許可済みの代替探索を残す。
+- [Commons #33](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/33#issuecomment-5603364383) では一つの掲載先が閉じても、出典を保った再検証・別媒体への退避を設計に残す。個々の再配布権は別に確認する。
+
 ## 7. 安全との関係
 
 安全と探索はゼロサムではない。

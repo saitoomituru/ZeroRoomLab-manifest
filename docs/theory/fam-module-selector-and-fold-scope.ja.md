@@ -251,6 +251,18 @@ normalization failure / independent identity need
   -> FAM extraction
 ```
 
+## 12. 旧案から実装を追う
+
+[#41 初案の訂正](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/41#issuecomment-5613757438) により、実行主体を `this` とする記述は旧案として読む。
+[科学Mapper #43](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/43#issuecomment-5613779119) では、Selfの計画から実験記録へ、そこから科学的合意へ進む各区間に、対応する出典と許可された遷移が要る。信仰上の目的や企業の目標が一致しても区間を省略しない。
+
+[FQueryの実装記録 #43](https://github.com/saitoomituru/FQuery/issues/43#issuecomment-5629572081) を次の単位で参照する。
+
+- [moduleとnode、LとmL](https://github.com/saitoomituru/FQuery/commit/bf287e6)、[adapter能力](https://github.com/saitoomituru/FQuery/commit/c830689)
+- [局所edgeへの限定](https://github.com/saitoomituru/FQuery/commit/57aa4aa880595d32372434715fc8c825872457ce)、[fam_refと循環停止](https://github.com/saitoomituru/FQuery/commit/635950d)
+
+[Manifestの反例](../../tests/test_joint.py) は契約の検査に限る。GUI統合やFQuery本体の再試験は含めない。
+
 ## 関連
 
 - [FAM / 情報子 / refFAM の参照境界](fam-infoton-reference-boundary.ja.md)
