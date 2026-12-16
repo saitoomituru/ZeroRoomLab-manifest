@@ -12,6 +12,8 @@ license: CC-BY 4.0
 
 # 人間とAIの異種帯域協調ループ
 
+本稿は[知能Harness原則](intelligence-minimum-constraint-max-exploration.ja.md) の局所profileである。人が境界を決めAIが内部を探索する分担を、他の組織やWorldの固定の上下関係にはしない。
+
 ## 0. このノートの立場
 
 このノートは、現代医学や臨床神経科学から人間を診断する文書ではない。

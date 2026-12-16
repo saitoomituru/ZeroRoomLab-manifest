@@ -6,6 +6,8 @@ ZeroRoomLab は、小口奉納、寄付、現物、廃材、計算資源、電�
 
 ここでは、上流公共財を独占せず、創業者や小口支援者へ集中した初期責任を引き受ける **Non-Exclusive Seed Steward** の方針を定義します。
 
+[Fold Clusterの原則](../theory/fold-cluster.ja.md) を適用する。Pain observed != Cause identified。資源不足の観測を残し、原因の候補と反証を別々に更新する。
+
 ## 最優先募集：恒常的な基盤運営資金（ベースロード）
 
 ZeroRoomLabの最優先の資源募集は、独立R&Dと文化・芸能活動を正常に継続するための**恒常的な基盤運営資金（ベースロード／Institutional Core Funding）**です。個別成果物の購入や国家級の大規模デプロイ予算ではなく、中堅企業程度の運営資源を想定した研究主体の維持を求めています。現行の生存限界での縮小運転を標準予算にしません。
@@ -39,6 +41,8 @@ Non-Exclusive Seed Steward方針に従い、複数の支援者が用途・期間
 現在は生存・越冬に使う電力と時間を優先しており、研究開発は停滞中。燃料・充電・輸送への協力は日々の負担を減らし、研究時間を取り戻す直接の支援になる。安定した研究用電力、計算資源、協力者、継続資金も引き続き必要。[本人報告と気象資料](../projects/2026-11-05-winter-survival-cogeneration.ja.md) / [越冬運用 #71](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/71)。
 
 ## 読む順番
+
+- [創業者への判断集中と比較試験の資源](founder-handoff-trial.ja.md)（#66）
 
 1. [Non-Exclusive Seed Steward 方針](non-exclusive-seed-steward.ja.md)
 2. [Open Lineage / Fork / 正統性ポリシー](open-lineage-and-fork-policy.ja.md)

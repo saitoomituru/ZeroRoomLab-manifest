@@ -1,6 +1,6 @@
 # Sphere系デプロイユースケース：意味OS・家電・商業ディストリビューション
 
-状態: [REVIEW] [ARCHITECTURE / DEPLOYMENT HYPOTHESIS] [NOT TESTED]
+状態: [REVIEW] [ARCHITECTURE / DEPLOYMENT HYPOTHESIS] [§9.2 MOCK TESTED / RUNTIME NOT TESTED]
 日付: 2026-12-10
 License: CC-BY-4.0
 対象: Portable Civilization #47 / ASTRO・AAE・Atlantis #21
@@ -84,7 +84,7 @@ Fold7G Trion Bond原資料のSelf-State / Causal Trace / Normative Stateを保�
 専門レシピ、モデル、追加MoE、サブスク、買い切り、保守、純正/第三者Agencyを自由に販売できる。共通化は接続と失敗応答の契約であり、探索技や料理の好みの一律化ではない。
 
 ## 9. 実在fixture: OpenSourcePITETO
-[OpenSourcePITETO](https://github.com/saitoomituru/OpenSourcePITETO) の公開READMEには家庭設備での調理実験 v0.2 Experimental/EATABLE の報告がある。油で多孔質化、味付け、オーブンで追い乾燥、冷却という工程分離と、人間による状態観測・試食feedbackを持つ。210℃はオーブン設定値であり油温ではない。原資料の食品安全境界を維持し、加熱中の試食は安全に取り出し冷ましてから行う。
+[OpenSourcePITETO](https://github.com/saitoomituru/OpenSourcePITETO/blob/084c41ab8de534834cdf8cf60f7ecb31f6face3d/README.md) の公開READMEには家庭設備での調理実験 v0.2 Experimental/EATABLE の報告がある。油で多孔質化、味付け、オーブンで追い乾燥、冷却という工程分離と、人間による状態観測・試食feedbackを持つ。210℃はオーブン設定値であり油温ではない。原資料の食品安全境界を維持し、加熱中の試食は安全に取り出し冷ましてから行う。
 
 MAGI/FAMのテストケースとして以下を提案:
 - Maxwell: 目的（美味しいポテチ）を設備・手段・レシピ固定より優先し、使えない機器/火力不足から別経路を残す。
@@ -109,6 +109,15 @@ Maxwellは目的のすり替えを検出、Urielは安全・実行・成果の�
 
 「芋を焼けた」という原資料の調理報告と、MAGI・Atlantisのruntime自動制御成功は別。後者はNOT TESTED。本書から機器操作・学習・外部送信権限は発生しない。
 
+### 9.2 オフライン検証（#80、#36、#45、#46）
+
+[有限例のモデル](../../scripts/joint_review.py) と [回帰テスト](../../tests/test_joint.py) を `python3 -B -m unittest discover -s tests -p test_joint.py` で実行する。
+380℃の架空要求とPITETOの工程は別の例である。
+
+- 参照遷移の有無、版の一致、客観記録を返す能力、許可（有・無・不明）、上限（不明・250・380・400）を全96通り組み合わせた。実行計画の候補に残るのは前三条件と許可が揃い、上限が380か400の2通り。実行成功を返す経路はない。
+- 上限250なら他の停止条件も含めて記録し、380の要求と準備済み範囲を維持する。別経路に元経路の許可は移らない。停止を観測しただけでは全経路の故障やモデル原因を確定できない。
+- PITETOではFry、Flavoring、Oven、Coolingを別工程として読む。試食と安全の組合せ15通りで、安全な別料理、評価欠損、好みどおりで安全不明を区別した。食感は模擬入力で、実際の味覚や温度を測定していない。
+
 ## 10. 商業とサポート境界
 自社最適化hostとSphere系部品を組み合わせる商業ディストロ、独自SDK、商業store、専用model、保守契約を各ライセンスの範囲で許容する。純正品の選択も自由。公式系譜/orthodoxy等の表示は既存lineage規約を別途参照し、単なる互換/利用にOrigin認可を要求しない。研究所は全家電や全モデルの保証を引き受けない。製品の保証帯域・保守・適用法令は当事者が負う。共通契約と贈与コモンズを一社へ排他的に囲い込まない。Non-Exclusive Seed Stewardと整合。収益予測や製品完成を主張しない。
 
@@ -117,7 +126,7 @@ Maxwellは目的のすり替えを検出、Urielは安全・実行・成果の�
 - [ ] Atlantis: A通信断、B接続劣化、C実行不能、MAGI自体障害、別Agencyへの波及、OS再起動からの復旧。
 - [ ] AAE: N/d/r/k/P分離、model別IF、個別/組合せ介入、凍結base、蒸留、必要火力・artifact/rollback。
 - [ ] IoT: AAE-only、ASTRO standalone、provider直結、異種host、offline/local-only、通知の最小開示。
-- [ ] LAST_ORDER: 380/250℃のmock、partial execution、unknown、誤成功防止、代替経路、authority。
+- [x] LAST_ORDER: 380/250℃のmock、partial execution、unknown、誤成功防止、代替経路、authority。
 - [ ] PITETO: 原資料pin、手動/模擬実行、三Position独立receipt、味覚/物理安全の別評価。安全なフレンチフライをポテチ要求の成功に誤昇格しないnegative fixture。
 - [ ] Solution系列: 1 personal / 2 SOHO・home server・PC / 3 MMO client / 4 DCの配置と既存Context責務を照合し、同時配置・host非依存・SDK交換を確認。
 - [ ] 独立実装・商業ディストロの互換宣言、license/lineage、責任境界。
@@ -133,5 +142,7 @@ Maxwellは目的のすり替えを検出、Urielは安全・実行・成果の�
 - [贈与コモンズ](../operations/gift-commons-lineage-and-local-world-extension.ja.md) / [FUNDING](../../FUNDING.md)
 - [ASTRO #7](https://github.com/saitoomituru/SphereASTRO/issues/7) / [AAE #11](https://github.com/saitoomituru/Sphere-aae/issues/11) / [Atlantis #19](https://github.com/saitoomituru/SphereOS-Atlantis/issues/19) / [Atlantis #38](https://github.com/saitoomituru/SphereOS-Atlantis/issues/38)
 - [PITETO](https://github.com/saitoomituru/OpenSourcePITETO)
+
+初稿時の記録（§9.2追加前）
 
 Declared position: Buddy Reviewer / deployment整理。Position-talk risk: vendor固定、全stack強制、商業KPIの目的化、UXをhashへ還元、PITETOの実測を自動制御へ昇格すること。三Positionは手動観点整理のみ。正式resolver/source deck未実行（SOURCE-BLOCK、正式MAGI監査未完）、historical OAEはunavailable。採用・実装・予算・他repo変更はUser Gate。本書はレビュー候補であり制定済みschema/稼働保証ではない。
