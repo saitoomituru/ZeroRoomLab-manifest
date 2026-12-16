@@ -111,6 +111,19 @@ Agency誤帰属、祈りや顕現の実行権限化を検出する実装reviewer
 - 日本語Kernel Sourceの直接翻訳を同一Prompt／PLI／SemanticKernelとして実行する
 - bilingual、architecture、神学・実践reviewなしにKernel portをcanonicalへ昇格する
 
+### 表示の来歴を検査する例（#30、候補）
+
+[比較用の型](../../scripts/review_boundaries.py) と[反例](../../tests/test_boundaries.py) は公式名一件だけを扱う。
+日本語表示「カミィ」、製品名 `Kamii`、機械用接頭辞 `KAMII_` を区別する。
+`SYSTEM_PRESENTATION` では日本語の版から対象localeの版へ直接派生させ、担当者、レビュー状態、未確認点を記録する。
+キー、エラーコード、引数名を原文の機械応答と照合し、翻訳文から停止や承認を推定しない。
+版の一致（CURRENT）と翻訳の承認は別。元の版が進めば該当表示だけSTALEとする。
+担当者は日本語の意図と現地の語用を照合し、対象の言語・地域・文字体系、必要なら右から左への表示を確認する。
+
+`AGENT_USERLAND_SPEECH` は自由会話、`WORLD_FLAVOR_INTERPRETATION` は翻案として公式欄と分ける。
+例えば「神」「God」は翻案に置ける。公式名への自動変換や機械応答の代行はできない。
+この例では翻訳経路の自己申告を検査する。未記録の中継、言語品質、Kernel移植、正式Schema・releaseは判定しない。
+
 ## 7. 関連文書
 
 - [コーディングAI向け日本語意訳レジスタ](coding-ai-japanese-paraphrase-register.ja.md)
