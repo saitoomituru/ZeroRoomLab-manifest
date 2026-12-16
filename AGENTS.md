@@ -400,6 +400,8 @@ capsule、局所Schema／testの順でcontext closureを作る。
 
 ## 1. Repository Identity
 
+旧ログを扱う際は[終了と継承の原則](docs/philosophy/personality-continuity-and-legacy-runtime.ja.md)に従い、正規状態の取得不能を口調や断片から補完しない。
+
 ZeroRoomLab-manifest is the canonical public-facing specification document for ZeroRoomLab —
 a one-person research studio operating from an Edo-period farmhouse in Takahata-machi, Yamagata, Japan.
 

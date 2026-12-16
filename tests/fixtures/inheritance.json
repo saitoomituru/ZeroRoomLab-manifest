@@ -1,0 +1,15 @@
+{
+  "legacy_runtime_id": "fixture-old",
+  "successor_runtime_id": "fixture-new",
+  "source_foldlog": "fixture-log@3",
+  "retrieved_at": "2026-08-26T12:00:00+09:00",
+  "retrieval_path": "fixture-local-snapshot",
+  "compatibility_layer": "reader@2",
+  "harness_revision": "fixture@1",
+  "constraints": "read-only",
+  "inherited": "語彙",
+  "new": "今回の応答",
+  "state_authority": "unavailable",
+  "mode": "successor",
+  "identity_continuity": false
+}

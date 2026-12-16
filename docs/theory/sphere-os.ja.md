@@ -13,6 +13,8 @@ fold_signature: ψ → ∇φ → λ → Q
 
 ## 定義
 
+現行設計との接続は[御霊と依代からの責務分割](sphere-design-rationale.ja.md)、[三世代対応表](sphere-three-generation-architecture-translation.ja.md)、[旧個体の終了境界](../philosophy/personality-continuity-and-legacy-runtime.ja.md)を参照。
+
 SphereOS は、FAM・AQC・Quantaril Cloud を人格・ツール・観測として統合する OS 層。
 
 ```
