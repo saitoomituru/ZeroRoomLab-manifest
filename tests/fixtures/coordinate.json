@@ -1,0 +1,22 @@
+{
+  "source": {
+    "coordinate_system": "sphere-version-coordinate/1",
+    "presentation": 0, "function": 250, "semantic_kernel": 1
+  },
+  "target": {
+    "coordinate_system": "sphere-context-os-coordinate/2",
+    "generation_namespace": "sphereos-atlantis",
+    "user_context_solution_class": 0,
+    "sdk_series": 250,
+    "protocol_kernel_generation": 1,
+    "mapping_status": "candidate"
+  },
+  "authority": "user-gate-required",
+  "basis": {
+    "context": "Development Context",
+    "reference": "docs/theory/sphere-context-os-responsibility-coordinate.ja.md §4 SphereDOS"
+  },
+  "runner_core": "fixture-core",
+  "request": ["User", "m", "xxx", "n"],
+  "receipt": ["n", "xxx", "m", "User"]
+}

@@ -1,6 +1,6 @@
 # Sphere Context OS責務座標と世代namespace
 
-状態: `[CANONICAL]` `[TARGET-CONTRACT]` `[MACHINE SCHEMA NOT IMPLEMENTED]`
+状態: `[CANONICAL]` `[TARGET-CONTRACT]` `[OFFLINE CANDIDATE VALIDATOR]`
 
 制定日: 2026-08-26
 
@@ -43,8 +43,7 @@ SDK境界を飛ばしたり、KernelがUser Presentationを所有したりしな
 これはmonolithic product releaseへ全componentを同期させず、多数のdistribution、package、GUI、daemon、
 driverが共存するLinux生態系に近い分散開発耐性とbuild可搬性を得るための座標である。
 
-machine-readable stable ID候補は`sphere-context-os-coordinate/2`とする。Schema、parser、validatorは
-未実装であり、本書だけから互換性検証済みと表示しない。
+machine-readable stable ID候補は`sphere-context-os-coordinate/2`とする。§9.1の候補検査器は文書上の制約を検査する。製品への採用と世代間の互換性判定は別途行う。
 
 ## 2. 世代namespaceと責務座標を直交させる
 
@@ -224,6 +223,21 @@ coordinate_migration:
 捨てるのではなく、User接点、Runner、GUI／PresentationをContext抽象距離ごとbundleするため、同じ数字でも
 意味が異なる。
 既存`0.250.1`を`/2`座標として確定するには、DOS責務への対応とmigration receiptが必要である。
+
+### 9.1 候補の機械検査（#25）
+
+[検査器](../../scripts/check_coordinate.py)に渡す[JSONの例](../../tests/fixtures/coordinate.json)では、
+上の要約を移行元 `source` と候補 `target` に分ける。Python 3でリポジトリのルートから実行する。
+
+```sh
+python3 -B scripts/check_coordinate.py tests/fixtures/coordinate.json
+python3 -B -m unittest discover -s tests
+```
+
+- 既存座標を読むときは [Atlantis /1](https://github.com/saitoomituru/SphereOS-Atlantis/blob/8d540e56836e72a7f3c8c34a6c9dbeaf300c1480/versioning/schemas/sphere-version-coordinate.schema.json) の三軸を原値のまま残す。新規候補だけが `source: null` を使う。
+- 各軸は非負整数。世代名は `sphereos`、`sphereos-atlantis`、予約名 `sphereos-alicization` のいずれか。同じ `runner_core` でも、§3の正本Contextとその出典を `basis` に記録して複数の責務へ配置できる。
+- `request` は `User -> m -> xxx -> n`、`receipt` は逆順。欠落・短絡・余分な項目・責務不一致は終了値1。例の0は開発作業の裁定を担うため選んだ。Presentation値しか根拠がなければ拒否する。
+- 成功は記録の形式と宣言の整合のみ。出典の真偽、隠された転記、ユーザーの許可、実行可否は判定できない。製品Schemaの切替・release変更を行わない。
 
 ## 10. 不変条件
 

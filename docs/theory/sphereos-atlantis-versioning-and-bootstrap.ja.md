@@ -238,7 +238,7 @@ mapping_status: candidate
 
 既存`/1`の`presentation: 0`と、`/2`の`user_context_solution_class: 0`は同じ値でも別の意味である。
 自動copyを禁止し、source座標、target座標、generation namespace、mapping authorityを持つmigration receiptを
-要求する。`/2` Schema、parser、validator、release表示は未実装である。
+要求する。`/2` の[候補検査器と移行例](sphere-context-os-responsibility-coordinate.ja.md)はオフラインで利用できる。製品Schemaへの切替とrelease表示は保留する。
 
 Solution、SDK、Protocol／Kernelを三ブロックへ分ける目的は、GUI、Runner、SDK、daemon、Host Adapterを
 monolithic releaseへ固定せず、異なるrepository／distributionが同じProtocol Generationを介して合成できる
