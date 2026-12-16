@@ -365,6 +365,8 @@ replaceable runtime / presentation / device / physical modules
 
 これは完成済み単一runtimeの図ではない。実装済みartifact、仕様策定中component、active research、long-term targetを各repositoryのstatusで確認すること。上位Programは[#47 Portable Civilization](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/47)で管理する。
 
+製品別の配置・帰還UX・障害境界・商業ディストロ・家電のLAST_ORDER・OpenSourcePITETO実験候補は[Sphere系デプロイユースケース](docs/projects/sphere-deployment-usecases.ja.md)を参照（レビュー候補、実装保証ではない）。
+
 ### Capital / social counterpart
 
 技術側のportable civilizationと、既存の**真ニートホワイトペーパー / 縄文文化圏2.0**は同じ設計系譜の別面である。後者はPatient Capital / Impact Patron、CC BYでfork可能な文化圏、マイクロコンポーネント、**祠単位のGit管理**、ラボ・弟子・部落・村という社会・資本側のdeployment modelを扱う。
