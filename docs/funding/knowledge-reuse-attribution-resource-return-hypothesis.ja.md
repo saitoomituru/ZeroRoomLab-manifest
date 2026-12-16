@@ -123,3 +123,58 @@ Contribute: 負例、PR、ボード貸与、実験電力、研究費など
 コモンズを壊さずにこの非対称性を縮めるには、技術・配布・帰属・資源調達を独立の設計対象として扱い、同じ指標へ潰さず反証可能な条件を作る必要がある。
 
 関連一次記録と追試報告は[Issue #60](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/60)へ集約する。
+
+
+## 7. 2026-12-16 追補：Cross-Cluster Bridge Penalty（CCBP、仮称）
+
+状態：`FIELD HYPOTHESIS / LITERATURE MAPPING / CAUSALITY UNKNOWN / RESOURCE-GATED`。既存研究への事例提供・共同検証を提案できる候補。新規学説の優先権、査読済み成果、特定人物・集団の差別意図を主張しない。
+
+### 問題設定
+
+「クラスター可燃性弾薬庫」は当事者の比喩。科学・AI、キャラクター文化・音声学習、非主流の言説、魔術・信仰、芸能・NSFW等を同一の真理レジスターに混ぜず、相互非敵対で橋渡しする主体について、**個別成果への評価と人物全体への公開推薦が分離する**可能性を調べる。接続・対話は相手の全主張への同意ではない。
+
+```
+contact != content evaluation != scoped endorsement
+scoped endorsement != whole-person endorsement
+private recognition != public attribution != cross-cluster propagation
+public recognition != voluntary material return
+```
+
+既存H1–H6に加え、評価者側が被ると予想する社会的連帯帰責（評判・所属・交友関係への評価の波及）が、異種クラスタ間の評価伝播を抑えるという H7 を置く。匿名・仮名、限定観客、非永続的な会話、作品単位の評価ではその摩擦が緩和され得る（H7a）。「責任レス」は法的免責ではなく、限定的評価を人格全体への連帯支持へ拡張しない条件。音声対話の情報量・親密性による効果は匿名性とは別仮説（H7b）。公開信用が報酬となる条件では逆効果も予測する。
+
+### 観測と射程
+
+- 公開事例：本書§2の外部技術記事は、技術知識の伝播と明示的creditの実例。人物全体の推薦や資源還流の証明ではない。
+- #58 の公開告知のクリックと公開反応・資源還流の分離も関連する。ただし意思・同一人物・決済離脱点はUNKNOWN。
+- 当事者のSNS観測では個別投稿への反応、保存、分野別フォロー、公開人物紹介の少なさを区別する。非公開・匿名の対話や支持の報告は研究動機として扱い、私的資料・相手の名前・画像・内容・個別取引は公開しない。研究参加者の匿名性と支持者の身元を紐付けない。公開検索で未検出はゼロではない。
+- 反応が実際に存在することと、反応しない理由の因果推定を分離。分野別需要、配布・推薦資格、理解コスト、資金能力、信頼、時間差、測定死角を競合説明として残す。
+
+### 先行研究との接続（2026-12-16 文献探索）
+
+| 文献 | 接続と限界 |
+|---|---|
+| Stovel et al. (2011), [Stabilizing brokerage](https://doi.org/10.1073/pnas.1100920108) | 仲介関係の不安定性と安定化機構（隔離、取り込み、組織への接合）。非独占・非敵対の仲介者を比較する入口。 |
+| [Known by the Company We Keep: Stigma-By-Association Effects in the Workplace (2008)](https://doi.org/10.5465/amr.2008.27752765) | 関係性を通じたスティグマ転移の理論。SNSでの紹介者側の予想コストへの適用は追加検証。 |
+| Hsu, Hannan & Koçak (2009), [Multiple Category Memberships in Markets](https://doi.org/10.1177/000312240907400108) | eBay・映画での複数カテゴリー所属の評価。作者の多属性性と作品の多属性性を別操作する根拠。 |
+| [One Size Fits All: Context Collapse, Self-Presentation Strategies and Language Styles on Facebook (2018)](https://academic.oup.com/jcmc/article/23/3/127/4962540) | 観客混在と自己呈示戦略。SNS上の相関研究であり本事例への因果移植ではない。 |
+| [Temporary sharing prompts unrestrained disclosures that leave lasting negative impressions (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5692543/) | 一時共有が開示を増やしても受け手の印象は残り得る。低帰責の一側面と反対方向の効果。 |
+
+Preference falsification、social image、structural holes、匿名寄付、ネットワーク拡散も追加レビュー候補。CCBPはこれらの統合・測定仮説で、既存概念の改名だけで新規性を主張しない。今回確認した文献は限定的で、包括的レビューではない。
+
+### 反証可能な実験設計
+
+同じ成果物を用い、作者情報（盲検／作者名のみ／複数活動を含む正確な紹介）と評価の公開範囲（匿名集計／限定観客／本人が選択する公開表明）を独立に操作する。作品評価、紹介意向、任意の実際の共有、予想評判コスト、他クラスタへの到達を別計測。音声と文章、記録の永続性、推薦配布を別要因にする。既存の#65の作者盲検に接続可能。実際の公開・寄付は強制せず、研究参加同意、撤回、倫理審査の要否、集計上の再識別リスクを確認する。
+
+- H7の予測：作品評価が同等でも、複数活動の開示と公開範囲の交互作用により推薦意向・行動が減る。
+- H7aの予測：匿名集計・限定観客等で差が縮む。効果なし、逆方向、作品評価だけで説明できる結果は反証・修正材料。
+- 配布や説明文の長さを統制した上で差が消える場合、別の競合仮説を優先。
+- 例示的モデル：T_ij = V_ij * D_ij * exp(-lambda * A_ij * C_ij)。評価V、接触D、予想連帯帰責A、文化摩擦C、感応度lambda。関数形・係数は未推定。加法・交互作用なし・逆符号モデルも比較する。
+- 事例研究、事前登録した比較実験、複数クリエーターの対照研究へ段階化。実測前に必要標本数と分析計画を定め、欠測・選択バイアス・公開検索の観測バイアスを明記。
+
+### 外部研究への接続・共同研究候補
+
+社会ネットワークの仲介研究、組織社会学のカテゴリー研究、CMC・HCIの文脈崩壊研究、文化経済学・OSS研究へ、匿名化したケース概要と上記の比較実験を提供する可能性がある。研究者への連絡は任意の共同検証打診であり、査読・採用・賛同を前提としない。公開可能な原典と負例、仮説、変数定義、研究倫理・資源要件をセットにした英語概要を次段階で準備する。特定の研究者・支援者の同意や連絡実績は未確認。
+
+関連：[#58](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/58)（資源還流・決済と分離）、[#60](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/60)（知識再利用と帰属）、[#65](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/65)（知名度・盲検評価）、[異棚参加・相互非越権](../operations/participation-nonjurisdiction-and-experience.ja.md)（設計原則であって実証結果ではない）。
+
+監査状態：正式MAGI実行receiptなし（SOURCE-BLOCK）。本追補は研究候補の保全であり、既存の確定主張・実装仕様・資金配分を変更しない。
