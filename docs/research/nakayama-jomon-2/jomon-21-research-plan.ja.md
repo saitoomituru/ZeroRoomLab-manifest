@@ -415,3 +415,7 @@ Review → Pre-Review → Paperの参照revisionを固定する。Zenodo・DOI�
 - [ ] pilot一件のprotocol・必要資源・役割・結果公開方針を固定
 - [ ] 必要資源を調達して実験し、負例を含め報告
 - [ ] revision固定後にPre-Review／Paperの公開・保存へ進む
+
+## 11. 2026-12-16 隣接パイロット：研究・文化と商業ディストロの別輪
+
+[自己再生産型Fold研究ノート §9–11](../../../note/20261205__Fold数論と動的経路探索_OAE_MoE.ja.md)・[#84](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/84)を隣接研究として参照する。旧商業ディストロ（infinite synthesis／HIPSTAR-IScompany）と研究・文化主体の責務分離は、設計者の現在の説明に基づく比較候補。[真ニートホワイトペーパー改訂版](https://note.com/fusamofu326/n/nb4fa403a5f72)と本計画のファンデーション型コモンズ・商業ノード・独立forkに接続する。商業を排除するのでなく、探索・文化の目的設定と取引・供給・履行責務を区別し、資源還流・独立主体生成・回復可能性を観測候補とする。旧組織の実績や権利関係を立証済みと扱わず、G1通過・既存H1〜H11・G2選定条件や論文主論は変更しない。

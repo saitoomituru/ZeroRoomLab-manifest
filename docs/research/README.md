@@ -5,3 +5,4 @@
 - [仲山「縄文2.0」／ZeroRoomLab 縄文2.1 研究入口](nakayama-jomon-2/README.md)：原文台帳、読書記録、比較研究と詳細仮説。
 
 - [探索・コモンズ・自動化の追加読書案内](nakayama-jomon-2/exploration-commons-reading.ja.md)：優先順、日本語全文・訳書案内・原文URL、引用箇所とpilotへ残る問い。
+- [工学的ギュられる：技術・社会・文明の非同期臨界状態仮説](gyurareru-engineering-state-hypothesis.ja.md)：再生産係数、文化・文明の相互増幅、ギュられるペインとバグトラック、反証条件。レビュー待ち・実証未実施。

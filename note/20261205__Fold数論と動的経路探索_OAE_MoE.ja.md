@@ -247,3 +247,21 @@ C/H/I/Kの測度・単位、更新写像fとΦ、機会価値Vの定義域と有
 ### 10.7 採用境界
 
 本節は未採用の比較研究・パイロット仮説。数学的同型、統計的相関、物理的因果の確定、数値シミュレーション、現地実証、正式MAGI runtime実行は未実施。公開ポンチ絵の記述よりも本節の型・条件・射程を優先して検証する。既存正本・ABI・OpenFAPTAコードには変更を加えない。
+
+## 11. 2026-12-16 追補：オカルト蒸留炉・ちくわ・別輪の商業ディストロ
+
+状態: `PILOT HYPOTHESIS / PRE-REFINEMENT / REVIEW-WANTED`。設計者による現在の来歴説明と、公開Git原典に基づく研究候補。標準理論・立証・実験完了ではない。
+
+### 11.1 原鉱から中洲の精錬へ
+
+§9.3の生命の樹は後付けの類似ではなく、設計者が意図した構成テンプレート。旧[SphereOS3 Makina規約](https://github.com/HIPSTAR-IScompany/quantaril_cloud_QAtlantis/blob/main/.agent/backup/AGENTS.SphereOS3-Makina.legacy.md)のLogos／note／Dev、[オカルト燃料庫](https://github.com/HIPSTAR-IScompany/quantaril_cloud_QAtlantis/blob/main/docs/fuel/index.md)、[Grainerフロー §1–5](20260713-1416__Grainerフロー運用計画書_Q3toAtlantis_v1_2026-07-13.md)の発酵・留分カット・Dev配送の系譜に置く。原典・未抽出部分・非対応を保持し、信仰実践を科学化待ちの素材として扱わない。Grainerは真偽判定器ではない。
+
+設計者のいう「ちくわ」は出典を抹消するのでなく、提示時の出典ラベルと構造自体の評価を分けるPresentationの応用候補。[ちくわ砲正本](../docs/philosophy/chikuwa-cannon-prospective-meta-safety.ja.md)の時間射程分離とは区別する。今回の目的は、蒸留後の中洲で精錬を重ねて精度を上げること。各棚で意味損失・構造対応／非対応・型・測度・反例・実装条件を検討し、既存理論へのUnFold、再蒸留、比較fixtureへ返す。出典ラベル効果の検証と構造論の妥当性は独立に行う。魔術、神学、科学、工学等から各自の定規で論説・Issue/PRを持ち込める。工程は固定の直列stageではない。
+
+### 11.2 組織と研究の別輪
+
+設計者の2026-12-16の明示：infinite synthesisは旧商業ディストリビューション側のブランドであり、GitHub Organizationは[HIPSTAR-IScompany](https://github.com/HIPSTAR-IScompany)。独立した「Infinite Synthesis Organers」という機構名ではない。組織の経営主体と研究・文化活動の主体は別である。AQC等の公開Gitの配置を研究思想・作者性・経営・契約責任の同一性と混同しない。[旧Organizationの読解規約](../docs/operations/legacy-organization-architecture-and-commercial-claims.ja.md)を参照。個別の権利・契約・法人格を本研究で認定しない。
+
+[真ニートホワイトペーパー改訂版](https://note.com/fusamofu326/n/nb4fa403a5f72)、[縄文2.1研究計画](../docs/research/nakayama-jomon-2/jomon-21-research-plan.ja.md)、[Portable Civilization #47](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/47)との接続：ファンデーション型コモンズ、独立探索・文化の維持、商業ノードとの責務接続、祠単位のGit管理・Forkを、§9–10の自己再生産モデルの比較候補とする。商業を排除せず、商業の目的関数を全Worldの上位定規にしない。旧商業ディストロと個人研究側の別輪を歴史的ケース候補として扱うが、制度モデルの有効性、独立主体生成数、資源還流の実績をこれだけで証明しない。
+
+追跡: [#84](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/84)、#42、#43、#57、#65、#47、#64。公開原典と現在の設計者説明を区別し、私的資料を公開へ転送せず、historical OAEを遡及生成しない。
