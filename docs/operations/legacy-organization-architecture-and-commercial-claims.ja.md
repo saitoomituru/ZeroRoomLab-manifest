@@ -94,3 +94,9 @@ running agents / simultaneous inference / updates / QPS / latency
 - [読者・AIの非裁定](reader-ai-non-adjudication-and-verification-cost.ja.md)のビッグマウス／検証費用規則を、理論値・実測値の区別へ具体化した補則。
 - [Context定規／OAE監査](context-ruler-and-causality-audit.ja.md)に従い、読み手の「完成品調達」や現代のVC DD基準を当時の商業構想へ暗黙注入しない。
 - 現行実装の状態はcomponentの一次資料・Issueに従う。本読解規約がテスト成功や規格認証を代行することはない。
+
+## 6. 2026-12-16 来歴補足：研究側と商業ディストリビューション側の別輪
+
+設計者の現在の説明では、infinite synthesisは旧商業ディストリビューション用のブランド、[HIPSTAR-IScompany](https://github.com/HIPSTAR-IScompany)はそのGitHub Organization。HIPSTARの事業経営と個人の研究・文化活動は別主体の責務として扱う。旧AQC等の配布場所は技術史の証跡であり、研究主体・経営主体・作者性・契約責任を一括同定する根拠ではない。これは現在の当事者説明で、過去の合意・法的権利帰属の認定ではない。
+
+[真ニートホワイトペーパー改訂版](https://note.com/fusamofu326/n/nb4fa403a5f72)と[縄文2.1研究計画](../research/nakayama-jomon-2/jomon-21-research-plan.ja.md)のファンデーション型コモンズと商業ノードの接続に対する歴史的比較候補として、[自己再生産型Fold研究ノート §11](../../note/20261205__Fold数論と動的経路探索_OAE_MoE.ja.md)・[#84](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/84)へ接続する。個別の旧契約、知財、債務、第三者の私的情報は[公開停止・法務資源ゲート](unpublished-legal-materials-funding-gate.ja.md)の射程に留め、過去の商業資料は改変しない。
