@@ -30,6 +30,11 @@ Under the Non-Exclusive Seed Steward policy, multiple supporters may share bound
 
 [GitHub Sponsors](https://github.com/sponsors/saitoomituru) · [日本語資金調達正本](docs/funding/README.ja.md#最優先募集恒常的な基盤運営資金ベースロード)
 
+
+**2026-12-18 通信停止時の支援受領 / Offline support intake:** 常用回線停止中は、ラボへの物理的な来訪・直接受け渡しが主要な代替支援経路です。来訪目的を尋ねられた場合は「YouTubeでふさもふ革命の実験動画を見ました」と実際の視聴経路を添えてください。[所在地・来訪案内・研究上の位置づけ](docs/funding/README.ja.md#2026-12-18-通信停止時の支援受領ラボへの物理アクセス)。
+
+During the connectivity outage, direct in-person contributions at ZeroRoomLab are the primary fallback for support intake. When asked about your visit, explain that you watched Fusamofu Revolution's experimental videos on YouTube, if applicable. [Location, access guidance and research context](docs/funding/README.ja.md#2026-12-18-通信停止時の支援受領ラボへの物理アクセス). Online replies may be delayed.
+
 ### 研究所のベースロードを支えてください
 
 ZeroRoomLabの最優先の資源募集は、独立R&Dと文化・芸能活動を正常に継続するための**恒常的な基盤運営資金（ベースロード／Institutional Core Funding）**です。個別成果物の購入や国家級の大規模デプロイ予算ではなく、中堅企業程度の運営資源を想定した研究主体の維持を求めています。現行の生存限界での縮小運転を標準予算にしません。
