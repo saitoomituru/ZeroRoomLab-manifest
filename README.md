@@ -22,6 +22,11 @@ ZeroRoomLabは、どう生き、何を探究し、どう表現するかを当事
 
 Our first funding priority is recurring institutional core funding for the lab, erotic performance and cultural work, and standing legal capacity. Support normal operation of existing assets separately from additional NPU or PC acquisition. [Funding details](FUNDING.md#fund-the-baseload-enable-the-research) / [GitHub Sponsors](https://github.com/sponsors/saitoomituru).
 
+
+**2026-12-18 通信停止時の支援受領 / Offline support intake:** 常用回線停止中は、ラボへの物理的な来訪・直接受け渡しが主要な代替支援経路です。来訪目的を尋ねられた場合は「YouTubeでふさもふ革命の実験動画を見ました」と実際の視聴経路を添えてください。[所在地・来訪案内・研究上の位置づけ](docs/funding/README.ja.md#2026-12-18-通信停止時の支援受領ラボへの物理アクセス)。
+
+During the connectivity outage, direct in-person contributions at ZeroRoomLab are the primary fallback for support intake. When asked about your visit, explain that you watched Fusamofu Revolution's experimental videos on YouTube, if applicable. [Location, access guidance and research context](docs/funding/README.ja.md#2026-12-18-通信停止時の支援受領ラボへの物理アクセス). Online replies may be delayed.
+
 **入口 / Quick paths:** [研究と設計の概要](docs/theory/semantic-fold-os-architecture.ja.md) · [Repository map](#repository-map) · [研究所の運用モデル](#manifest-operating-model) · [AIエージェント向け手順](#using-this-repository-as-an-ai-context-formatter) · [研究の継続・資金と現物支援](docs/funding/README.ja.md) · [政策提案・公開記録](#project-wide-publications-and-policy-proposals)
 
 ZeroRoomLab is a one-person research studio and fabrication space
