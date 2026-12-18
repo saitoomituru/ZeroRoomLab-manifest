@@ -35,6 +35,20 @@ Under the Non-Exclusive Seed Steward policy, multiple supporters may share bound
 
 During the connectivity outage, direct in-person contributions at ZeroRoomLab are the primary fallback for support intake. When asked about your visit, explain that you watched Fusamofu Revolution's experimental videos on YouTube, if applicable. [Location, access guidance and research context](docs/funding/README.ja.md#2026-12-18-通信停止時の支援受領ラボへの物理アクセス). Online replies may be delayed.
 
+## In-kind support: Amazon Japan wish lists / 現物支援
+
+In addition to direct in-person contributions, supporters may use the following public wish lists for delivery-based in-kind support.
+
+| Resource category / 資源区分 | Examples / 内容例 | Wish list |
+| --- | --- | --- |
+| Life support and lab supplies / 生命維持・研究所部材 | Food, household cleaning supplies, IPA, resin, LiFePO4 batteries, semiconductor and electronic components | [Amazon Japan](https://www.amazon.jp/hz/wishlist/ls/2HRYIAPD4FND5?ref_=wl_share) |
+| Arts, culture and NSFW production / 芸術・文化・NSFW制作 | NSFW costumes, props and art supplies | [Amazon Japan](https://www.amazon.jp/hz/wishlist/ls/P8AS37S6KR88?ref_=wl_share) |
+| Finished equipment / 完成品機材 | GoPro cameras, MacBook Pro and other ready-to-use equipment | [Amazon Japan](https://www.amazon.jp/hz/wishlist/ls/1TYYQP6JJQGDG?ref_=wl_share) |
+
+These lists distinguish survival and research supplies, cultural and performance production, and finished equipment procurement. Replacement and routine operation remain distinct from capability expansion. Contributions are voluntary and non-exclusive; they purchase no deliverables, services or rights. During the connectivity outage, acknowledgments may be delayed. Listing an item does not imply receipt or deployment.
+
+[日本語資金調達正本](docs/funding/README.ja.md#現物支援amazonほしい物リスト)
+
 ### 研究所のベースロードを支えてください
 
 ZeroRoomLabの最優先の資源募集は、独立R&Dと文化・芸能活動を正常に継続するための**恒常的な基盤運営資金（ベースロード／Institutional Core Funding）**です。個別成果物の購入や国家級の大規模デプロイ予算ではなく、中堅企業程度の運営資源を想定した研究主体の維持を求めています。現行の生存限界での縮小運転を標準予算にしません。
