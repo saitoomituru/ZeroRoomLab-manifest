@@ -27,6 +27,8 @@ Our first funding priority is recurring institutional core funding for the lab, 
 
 During the connectivity outage, direct in-person contributions at ZeroRoomLab are the primary fallback for support intake. When asked about your visit, explain that you watched Fusamofu Revolution's experimental videos on YouTube, if applicable. [Location, access guidance and research context](docs/funding/README.ja.md#2026-12-18-通信停止時の支援受領ラボへの物理アクセス). Online replies may be delayed.
 
+**現物支援 / In-kind support (Amazon Japan):** [生命維持・研究所部材 / Life support & lab supplies](https://www.amazon.jp/hz/wishlist/ls/2HRYIAPD4FND5?ref_=wl_share) · [NSFW衣装・小道具・美術画材 / Costumes, props & art supplies](https://www.amazon.jp/hz/wishlist/ls/P8AS37S6KR88?ref_=wl_share) · [完成品機材 / Finished equipment](https://www.amazon.jp/hz/wishlist/ls/1TYYQP6JJQGDG?ref_=wl_share)。 [支援方針 / Funding details](FUNDING.md#in-kind-support-amazon-japan-wish-lists--現物支援)
+
 **入口 / Quick paths:** [研究と設計の概要](docs/theory/semantic-fold-os-architecture.ja.md) · [Repository map](#repository-map) · [研究所の運用モデル](#manifest-operating-model) · [AIエージェント向け手順](#using-this-repository-as-an-ai-context-formatter) · [研究の継続・資金と現物支援](docs/funding/README.ja.md) · [政策提案・公開記録](#project-wide-publications-and-policy-proposals)
 
 ZeroRoomLab is a one-person research studio and fabrication space
