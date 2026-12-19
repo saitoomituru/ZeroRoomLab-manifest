@@ -78,6 +78,10 @@ Non-Exclusive Seed Steward方針に従い、複数の支援者が用途・期間
 5. [en-US: Non-Exclusive Seed Steward](non-exclusive-seed-steward.en-US.md)
 6. [Quantaril 公式ドメイン現状（wallet pain / DEAD namespace）](../preservation/quantaril-domain-status.ja.md)
 
+## 自律型支援と責任律速（研究仮説）
+
+[自律型支援への転換と責任律速型資源流通障害（ASTP）](autonomy-support-transition-hypothesis.ja.md)：完成品とバルク資源の調達差、社会的地位による技能評価、依存型援助、責任バンドリング、支援者の認知・法務負担を分離して検証する。無条件・非独占の支援方針を維持し、支援者に成果保証・設計判断を要求しない。臨床介入技法の転用は未検証の研究仮説であり、支援者を診断しない。関連 #58 #74 #71 #4。
+
 ## 資金の三層
 
 ### 小口奉納・寄付
