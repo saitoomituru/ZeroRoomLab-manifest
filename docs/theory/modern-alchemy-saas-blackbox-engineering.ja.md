@@ -78,7 +78,7 @@ HTTP成功、課金成功、message到達、service実行、目的λ達成を別
 
 ## 7. FQuery / FAM / OAEへの接続案
 
-[FQuery README](https://github.com/saitoomituru/FQuery/blob/8d540e56836e72a7f3c8c34a6c9dbeaf300c1480/README.md)のopen-world contractを維持する。
+[FQuery README](https://github.com/saitoomituru/FQuery/blob/95b0eab17c7dbc32f6e2441fc1722a5431a20a40/README.md)のopen-world contractを維持する。
 
 - refFAM: fact-freeな分類、質問、写像、比較・検証手順。錬金術語彙は任意profileでありCore enumにしない。
 - 通常FAM: 特定APIの観測、状態、条件、資源、結果、未観測範囲。
