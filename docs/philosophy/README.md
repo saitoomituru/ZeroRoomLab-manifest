@@ -18,6 +18,8 @@ They define how those layers may connect without one layer silently cancelling a
 | [Docker創世記：信仰実践から地上のSphereOSへの着想](docker-genesis-origin.ja.md) | 本人の信仰上の来歴、地上向けの互換機・別実装、他の実践者による持ち帰りとIssue／PR参加 |
 | [Thought lineage](thought-lineage.ja.md) | Intellectual and religious lineage of ZeroRoomLab and fusamofu |
 
+| [ニセモノAI：異種知能の役割互換と遊戯型アライメント (n=1)](protein-silicon-intelligence-nisemono-ai-case-2026-12-23.ja.md) | External gamification case, role exchange, voluntary exploration and human-generated alignment data |
+
 ## Shared boundary
 
 ZeroRoomLab does not require faith to become agnosticism before technical work can begin.
