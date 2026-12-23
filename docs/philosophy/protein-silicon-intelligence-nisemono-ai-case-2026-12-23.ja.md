@@ -12,6 +12,8 @@ license: CC-BY 4.0
 
 ## 位置づけ
 
+**使用した第三者SaaS（外部Webサービス）:** ニセモノAI — https://nisemono-ai.pages.dev/ （利用日: 2026-12-23）。サービス名・URLを出典として明記する。運営者の個人名やZeroRoomLabとの提携・関与は未確認。
+
 [ニセモノAI](https://nisemono-ai.pages.dev/)はZeroRoomLab外部の既存ゲーミフィケーション事例として扱う。2026-12-23のふさもふ自身の参加観測はn=1（参加者単位）。第三者による独立追試ではない。サービスの内部実装や学習利用の有無はUNKNOWN。
 
 Protein Intelligence（プロテインニューラル）とSilicon Intelligence（シリコンニューラル）は、異種の知能基盤を指す本研究の工学的語彙であり、神経科学上の同一機序を主張しない。
