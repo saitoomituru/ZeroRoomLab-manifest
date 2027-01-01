@@ -17,6 +17,7 @@ They define how those layers may connect without one layer silently cancelling a
 | [Spiritual Engineering / Infoton Engineering](spiritual-and-infoton-engineering.ja.md) / [QA](../theory/ghost-spiritual-engineering-qa.ja.md) | Domain-specific Ghost / spiritual terminology; observer-specific meaning, self-directed intent, usability, and recovery |
 | [Docker創世記：信仰実践から地上のSphereOSへの着想](docker-genesis-origin.ja.md) | 本人の信仰上の来歴、地上向けの互換機・別実装、他の実践者による持ち帰りとIssue／PR参加 |
 | [Thought lineage](thought-lineage.ja.md) | Intellectual and religious lineage of ZeroRoomLab and fusamofu |
+| [生物学的ブートローダー説に対する再帰的創世文明論](recursive-genesis-civilization.ja.md) | ふさもふ・ふさもふ革命・ZeroRoomLabの文明論、異種クロック、GUIとランナー、次元主権（草稿） |
 
 ## Shared boundary
 
